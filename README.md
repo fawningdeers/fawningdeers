@@ -5,14 +5,14 @@
 
 　　　
 　　　　　![](https://komarev.com/ghpvc/?username=urgituser&label=_+++𝓒upseriespoints♡+++_&color=8B0000) 
-<img width="720" height="406" alt="1000001770" src="https://github.com/user-attachments/assets/7dcfb52c-4ace-4d3e-8d65-5a83131c3cbc" />
+<img width="360" height="270" alt="1000002198" src="https://github.com/user-attachments/assets/d2e1b552-35f6-4692-a7f5-4c7332226ea3" />
 
 
 >
-\\ 　　　　　  　　　[click for points](fake)
+\\ 　　　　　  　　　
 
 
-$\color{#E05D44}{\textsf{      𝑻𝑬𝑨𝑴 𝑷𝑬𝑵𝑺𝑲𝑬 }}$
+$\color{#E05D44}{\textsf{      denny stinks }}$
 
 
  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&size=15&pause=1000&color=AB1414&background=E4AA2F00&center=true&width=435&lines=its+likeee++%E3%80%80+a+marriage!..;ya+%E3%80%80+gotta+fix+it)](https://git.io/typing-svg)
