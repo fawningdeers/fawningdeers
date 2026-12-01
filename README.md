@@ -12,7 +12,7 @@ $\color{#895129}{\textsf{      looks better on dark mode }}$
  　　　　　  　　　
 
 
-
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=12&pause=1000&color=FFFFFF&center=true&width=435&lines=come++++around+soon!+;ya+know+where+%E3%80%80to+look%2C+)](https://git.io/typing-svg)
 
 
  
