@@ -1,7 +1,7 @@
 
 
- 　　　　　　　　　
-        
+ 　　　　　　　
+$\color{#895129}{\textsf{      looks better on dark mode }}$    
 
 　　　
 　　　　　![](https://komarev.com/ghpvc/?username=urgituser&label=_+++ⅆ౿౿𝕣ხ𑄜ᨰᩛ𑂘+++_&color=895129) 
@@ -9,10 +9,10 @@
 
 
 >
-\\ 　　　　　  　　　
+ 　　　　　  　　　
 
 
-$\color{#895129}{\textsf{      wip readme }}$
+
 
 
  
