@@ -13,8 +13,6 @@ $\color{#895129}{\textsf{      looks better on dark mode }}$
 >
  　　　　　  　　　
 
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=12&pause=1000&color=FFFFFF&center=true&width=435&lines=come++++around+soon!+;ya+know+where+%E3%80%80to+look%2C+)](https://git.io/typing-svg)
-
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&size=14&pause=1000&color=F7F7F7&center=true&width=435&lines=your+++beautiful+dear+angel+;Jesus+christ%2C++cotton+candy)](https://git.io/typing-svg)
 
  
