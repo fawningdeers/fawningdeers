@@ -2,6 +2,8 @@
 
  　　　　　　　
 $\color{#895129}{\textsf{      looks better on dark mode }}$    
+<img width="20" height="20" alt="1000002340" src="https://github.com/user-attachments/assets/93e888e4-1eb4-4868-819d-9fac3b230ce1" />
+
 
 　　　
 　　　　　　![](https://komarev.com/ghpvc/?username=urgituser&label=_+++ⅆ౿౿𝕣ხ𑄜ᨰᩛ𑂘♥︎+++_&color=895129) 
