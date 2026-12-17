@@ -1,7 +1,6 @@
 [![Untitled161-0000-03-22-20261216164929.png](https://i.postimg.cc/5NGvQNW1/Untitled161-0000-03-22-20261216164929.png)](https://postimg.cc/4m6nrG3F)
 
- 　　　　　　　
-$\color{#895129}{\textsf{ 𐑙𑄜𑄜𐓦𑂘 ꩭ𝕣౿ȶȶเ౿𝕣 𑄜ກ ⅆᨡ𝕣𐓦 ᧗ᤢ𑄜ⅆ౿ }}$    
+ 　　　　　　　$\color{#895129}{\textsf{ 𐑙𑄜𑄜𐓦𑂘 ꩭ𝕣౿ȶȶเ౿𝕣 𑄜ກ ⅆᨡ𝕣𐓦 ᧗ᤢ𑄜ⅆ౿ }}$    
 
 　　　
 　　　　　　![](https://komarev.com/ghpvc/?username=urgituser&label=_+++ⅆ౿౿𝕣ხ𑄜ᨰᩛ𑂘♥︎+++_&color=895129) 
