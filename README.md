@@ -1,4 +1,5 @@
-[![q35vc2.png](https://i.postimg.cc/T13Qtw78/q35vc2.png)](https://postimg.cc/hzN9jSRM)
+<img width="1280" height="369" alt="1000002498" src="https://github.com/user-attachments/assets/77f95802-e14a-40af-9423-f418506e8b80" />
+
 
  　　　　　　　
 $\color{#895129}{\textsf{      looks better on dark mode! }}$    
@@ -15,3 +16,4 @@ $\color{#895129}{\textsf{      looks better on dark mode! }}$
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&size=14&pause=1000&color=F7F7F7&center=true&width=435&lines=your+++beautiful+dear+angel+;Jesus+christ%2C++cotton+candy)](https://git.io/typing-svg)
 
  
+<img width="1280" height="118" alt="1000002499" src="https://github.com/user-attachments/assets/06624d73-ba8e-4fe2-888c-22dc40be8080" />
